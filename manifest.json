@@ -1,0 +1,22 @@
+
+{
+  "id": "./",
+  "name": "Embarque Universitário",
+  "short_name": "Embarque",
+  "description": "Sistema de controle de embarque universitário - Rio Maria e Redenção.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#123B65",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
